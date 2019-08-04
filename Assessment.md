@@ -3,6 +3,7 @@
 - Project - 50%
      - Paradata: 20%
      - the Thing itself: 30%
+     - in the case of a 'Glorious Failure', those values can be reversed, ie, the paradata becomes 30%, the Thing becomes 20%
 
 Collaboration is Ok: if you wish to collaborate (3 people max), you will need to work out a formal agreement on who is doing what, how your work will proceed, and a process for conflict resolution. This **must** be discussed and OK'd by Dr. Graham. A corresponding greater amount of work is expected from collaborative groups.
 
