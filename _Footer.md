@@ -1,0 +1,1 @@
+HIST5706|DIGH5902 Fall 2019 @ [Carleton History](http://carleton.ca/history) with [Shawn Graham](http://shawngraham.github.io)
