@@ -1,9 +1,10 @@
-- 4 Oral Reports - 25%
-- 10 Devlogs - 25%
-- Project - 50%
-     - Paradata: 20%
-     - the Thing itself: 30%
-     - in the case of a 'Glorious Failure', those values can be reversed, ie, the paradata becomes 30%, the Thing becomes 20%
+- 4 Oral Reports: 
+- 10 Devlogs: 
+- Project 
+     - Paradata: 
+     - the Thing itself: 
+     
+The actual weighting of these elements are up to you. Note that there are more elements devoted to _process_ and _reflection_ than anything else. I would suggest 25|25|50 <-(20/30) as a starting point, but this will be discussed _and will be individualized_. I reserve the right of last say on the matter.
 
 Collaboration is Ok: if you wish to collaborate (3 people max), you will need to work out a formal agreement on who is doing what, how your work will proceed, and a process for conflict resolution. This **must** be discussed and OK'd by Dr. Graham. A corresponding greater amount of work is expected from collaborative groups.
 
