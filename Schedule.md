@@ -14,13 +14,15 @@ _What digital history is and could be; counternarratives and hidden stories; Ott
 
 _Design thinking; affordances; Some guerilla technologies: projection mapping, augmented reality, location based digital games_ 
 
-In particular, we are going to think of using these things in the first case around the Carleton Campus. **Things to Read** Do check through the materials on the [[Helpful Things]] page; in particular, see Nowviskie's [Resistance in the Materials](http://nowviskie.org/2013/resistance-in-the-materials/) and [5 Spectra](http://nowviskie.org/2017/5-spectra/#more-3024). Also: [Zarzycki, Augmented Cities, Revealed Narratives](https://dl.acm.org/citation.cfm?doid=2992135.2992137)
+In particular, we are going to think of using these things in the first case around the Carleton Campus. 
+
+**Things to Read for Today** Do check through the materials on the [[Helpful Things]] page; in particular, see Nowviskie's [Resistance in the Materials](http://nowviskie.org/2013/resistance-in-the-materials/) and [5 Spectra](http://nowviskie.org/2017/5-spectra/#more-3024). Also: [Zarzycki, Augmented Cities, Revealed Narratives](https://dl.acm.org/citation.cfm?doid=2992135.2992137)
 
 3. September 24th
 
 _poetic terrorism and art as sabotage; case studies; brainstorming_
 
-**Things to read** [chapters 2 & 6 (short) on Poetic Terrorism, Art sabotage](https://ia800208.us.archive.org/14/items/al_Hakim_Bey_T.A.Z._The_Temporary_Autonomous_Zone_Ontological_Anarchy_Poetic_Terror/Hakim_Bey__T.A.Z.__The_Temporary_Autonomous_Zone__Ontological_Anarchy__Poetic_Terrorism_a4.pdf), [Photovoice](http://womenofneokcphotovoice.oucreate.com/)
+**Things to Read for Today** [chapters 2 & 6 (short) on Poetic Terrorism, Art sabotage](https://ia800208.us.archive.org/14/items/al_Hakim_Bey_T.A.Z._The_Temporary_Autonomous_Zone_Ontological_Anarchy_Poetic_Terror/Hakim_Bey__T.A.Z.__The_Temporary_Autonomous_Zone__Ontological_Anarchy__Poetic_Terrorism_a4.pdf), [Photovoice](http://womenofneokcphotovoice.oucreate.com/)
 
 **your online presence built; it should have one entry in it already reacting to what you have already done/learned. One devlog per week is now required for a total of 10 entries. See [[Assessment]]
 
