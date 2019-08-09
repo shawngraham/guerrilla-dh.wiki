@@ -38,9 +38,11 @@ Click each date to see the associate plan-for-the-day, with readings, things to 
 
 > _Formal-ish Report 2: project updates: key problems_
 
-#### 9. [[November 11th]]
+I might be away this week; if so, the report will happen next week and this week will be studio time.
 
-> _studio time_  I might be away this week; conduct yourselves accordingly.
+#### 9. [[November 12th]]
+
+> _studio time_  
 
 #### 10. [[November 19th]]
 
