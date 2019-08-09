@@ -1,4 +1,4 @@
-Welcome to the 5702w-w18 wiki! Course splash website is [here](https://shawngraham.github.io/guerilla-dh)
+Welcome to the Guerilla DH wiki! Course splash website is [here](https://shawngraham.github.io/guerilla-dh)
 
 Tuesdays, 8.35 - 11.25, PA436.
 
