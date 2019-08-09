@@ -2,13 +2,14 @@ Each session will be a mixture of you reporting on tutorials you've done, things
 
 On the first day, we're going to build some basic familiarity with building, hosting, deploying, and forking some basic websites. If you want to get a jump on that, you can beging with [this](https://upbeat-nobel-727f34.netlify.com) to set up your web presence. **If you have privacy concerns** talk with me first. There are many ways to accomplish the learning goals for this course.
 
-Also here is some [[Neat stuff as I find it]]
+Also here is some [[Neat stuff as I find it]].
 
-1. September 10th [supporting slides](#)
+Click each date to see the associate plan-for-the-day, with readings, things to get done, and so on.
+
+1. [[September 10th]] [supporting slides](#)
 
 _What digital history is and could be; counternarratives and hidden stories; Ottawa as canvas; the Library's [emerging technology collection](https://library.carleton.ca/research/collection/emerging-technology-collection)_
 
-**to do before the week is out** Have the linked texts referenced in [[Core Concepts]] read and annotated. Use a 3w's approach: what is **w**eird; what is **w**onderful; what is **w**orrying - and why? Feel free to respond to each other as well.
 
 2. September 17th 
 
