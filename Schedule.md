@@ -11,15 +11,12 @@ Click each date to see the associate plan-for-the-day, with readings, things to 
 _What digital history is and could be; counternarratives and hidden stories; Ottawa as canvas; Your digital face is **you**. Which you do you want to be?_
 
 2. [[September 17th]]
+
 _What do you want Digital History to be?_
 
-3. September 24th 
+3. [[September 24th]] 
 
 _Design thinking; affordances; Some guerilla technologies: projection mapping, augmented reality, location based digital games_ 
-
-In particular, we are going to think of using these things in the first case around the Carleton Campus. 
-
-**Things to Read for Today** Do check through the materials on the [[Helpful Things]] page; in particular, see Nowviskie's [Resistance in the Materials](http://nowviskie.org/2013/resistance-in-the-materials/) and [5 Spectra](http://nowviskie.org/2017/5-spectra/#more-3024). Also: [Zarzycki, Augmented Cities, Revealed Narratives](https://dl.acm.org/citation.cfm?doid=2992135.2992137)
 
 4. October 1
 
