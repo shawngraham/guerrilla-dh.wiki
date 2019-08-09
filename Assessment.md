@@ -10,7 +10,7 @@ Collaboration is Ok: if you wish to collaborate (3 people max), you will need to
 
 ## Oral Reports
 
-These can be as formal or informal as you like. You have between 7 and 10 minutes. 
+These can be as formal or informal as you like. You have between 7 and 10 minutes (although there is some latitude; more guidance can be found in the [[Schedule]]. Precise details of content/format subject to change with warning. 
 
 > Oral Report 1: cracks in the system. How has your chosen tech been used in Ottawa? How could it be used? What are its affordances and edges? Where and why do these resonate with the history you wish to tell/explore? What is it that you don't know but need to find out?
 
