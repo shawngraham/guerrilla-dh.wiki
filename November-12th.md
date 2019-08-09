@@ -1,4 +1,3 @@
-_**nb** I might be away this week_
 
 Come ready to work. This is a three hour space devoted to your work in an atmosphere where you can draw on each other as needed. If you warn me ahead of time that there is a particular problem, tool, approach, or issue, I can prepare accordingly.
 
