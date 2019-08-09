@@ -1,4 +1,4 @@
-Each session will be a mixture of you reporting on tutorials you've done, things you've read, work you've completed, and me guiding your thinking about how we could uses these tools, skills, or perspectives towards a 'guerilla digital public history', whatever that may be. 
+Each session will be a mixture of you reporting on tutorials you've done, things you've read, work you've completed, and me guiding your thinking about how we could uses these tools, skills, or perspectives towards a 'guerrilla digital public history', whatever that may be. 
 
 On the first day, we're going to build some basic familiarity with building, hosting, deploying, and forking some basic websites. If you want to get a jump on that, you can beging with [this](https://upbeat-nobel-727f34.netlify.com) to set up your web presence. **If you have privacy concerns** talk with me first. There are many ways to accomplish the learning goals for this course.
 
@@ -16,7 +16,7 @@ Click each date to see the associate plan-for-the-day, with readings, things to 
 
 #### 3. [[September 24th]] 
 
-> _Design thinking; affordances; Some guerilla technologies: projection mapping, augmented reality, location based digital games_ 
+> _Design thinking; affordances; Some guerrilla technologies: projection mapping, augmented reality, location based digital games_ 
 
 #### 4. [[October 1st]]
 
