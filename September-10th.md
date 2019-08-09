@@ -1,4 +1,4 @@
-# Topics
+## Topics
 _What digital history is and could be; counternarratives and hidden stories; Ottawa as canvas; Your digital face is **you**. Which you do you want to be?_
 
 + digital history as a research method [eg Milner, Nanohistory](https://www.nanohistory.org//)
