@@ -24,15 +24,13 @@ Go wild. Think big. Impress us. Ground what you're going to do in the literature
 
 Paradata are the data that describe the scholarly apparatus behind your creative choices. See [the London Charter](http://www.londoncharter.org/glossary.html) and [HeritageJam](http://www.heritagejam.org/)
 
-> Oral report 4: The Aftermath
-
-Your response to _someone else's_ project, to the course as a whole. What have your peers learned? What have _you_ learned? How has their work made _you_ a better/different historian? That is to say, you are making a critical constructive response in the manner of [Epoiesen](http://epoiesen.library.carleton.ca)
+During the final meeting of term, you'll be showing off your work to everyone. Be ready to respond to each other's work in a constructive manner: What have your peers learned? What have _you_ learned? How has their work made _you_ a better/different historian? Within ten days of the end of term, write your response as a **final devllog entry**. That is to say, you are making a critical constructive response in the manner of [Epoiesen](http://epoiesen.library.carleton.ca)
 
 ## Devlogs
 
 Ten entries. These entries are your own personal notes on what you're doing, what you're reading, what you're drawing on, and why. In an ideal world, these would let someone else reproduce your project (recreate it from scratch and arrive at the same thing) and replicate it (follow your method on a different body of evidence). These can be a mixture of bullet points and narrative, however you like. You need to also create a repo just for your project materials itself, and keep everything you build there.
 
-For guidance on one way to use your Github account to write your devlog entries, [see this help file](https://github.com/shawngraham/dhcu-notebook-example/blob/master/devlog/making-devlog.md).
+One of your ten devllog entries is actually a reflection on your peers' project work, to be completed/submitted within ten days of the end of term.
 
 ## Project
 
