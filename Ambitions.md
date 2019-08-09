@@ -2,7 +2,7 @@ True confession: I have no training in digital history. I trained as an archaeol
 
 It's a helluva way to learn, when your job is on the line.
 
-My goals then for you is to make it safe to fail at this thing 'digital history'. There are no hidden gotchas here. I know that most of you will have very little meaningful digital experience - there's a difference between _using_ a tool or platform given to you, and _opening the hood_ to understand why something is the way it is: and to use that knowledge to tell better history.
+My goal then for you is to make it safe to fail at this thing 'digital history'. There are no hidden gotchas here. I know that most of you will have very little meaningful digital experience - there's a difference between _using_ a tool or platform given to you, and _opening the hood_ to understand why something is the way it is: and to use that knowledge to tell better history.
 
 Therefore, 
 
