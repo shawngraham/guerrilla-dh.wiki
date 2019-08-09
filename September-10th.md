@@ -21,12 +21,11 @@ and maybe digital history is also .... playful? [Historical Friction](http://sha
 
 ## To read before next week
 
-It's not that I'm paranoid, but we all should be. Have [DIY Feminist Cybersecurity](https://hackblossom.org/cybersecurity/) read for next week. It's ok if you don't understand or are not familiar with everything that is going on there. Browse and annotate what you have questions about.
-
 + Have the linked texts referenced in [[Core Concepts]] read and annotated. They are mostly quite short. Use a 3w's approach: what is **w**eird; what is **w**onderful; what is **w**orrying - and why? 
 + Respond to each other as well.
 + Remember that Hypothesis can annotated pdf when opened in the browser.
 
+**If you have time** It's not that I'm paranoid, but we all should be. Just give [DIY Feminist Cybersecurity](https://hackblossom.org/cybersecurity/) a look over for next week. It's ok if you don't understand or are not familiar with everything that is going on there. Browse and annotate what you have questions about.
 
 ### Help Re Hypothesis
 
