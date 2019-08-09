@@ -6,54 +6,53 @@ Also here is some [[Neat stuff as I find it]].
 
 Click each date to see the associate plan-for-the-day, with readings, things to get done, and so on.
 
-1. [[September 10th]] 
+#### 1. [[September 10th]] 
 
-_What digital history is and could be; counternarratives and hidden stories; Ottawa as canvas; Your digital face is **you**. Which you do you want to be?_
+> _What digital history is and could be; counternarratives and hidden stories; Ottawa as canvas; Your digital face is **you**. Which you do you want to be?_
 
-2. [[September 17th]]
+#### 2. [[September 17th]]
 
-_What do you want Digital History to be?_
+> _What do you want Digital History to be?_
 
-3. [[September 24th]] 
+#### 3. [[September 24th]] 
 
-_Design thinking; affordances; Some guerilla technologies: projection mapping, augmented reality, location based digital games_ 
+> _Design thinking; affordances; Some guerilla technologies: projection mapping, augmented reality, location based digital games_ 
 
-4. [[October 1st]]
+#### 4. [[October 1st]]
 
-_poetic terrorism and art as sabotage; case studies; brainstorming_
+> _poetic terrorism and art as sabotage; case studies; brainstorming_
 
+#### 5. [[October 8th]]
 
-5. [[October 8th]]
+> _Formal-ish Presentation 1: Cracks in the System_
 
-_Formal-ish Presentation 1: Cracks in the System_
+#### 6. [[October 15th]]
 
-6. [[October 15th]]
+> _studio time_
 
-_studio time_
+#### 7. [[October 29th]]
 
-7. [[October 29th]]
+> _studio time_
 
-_studio time_
+#### 8. [[November 5th]]
 
-8. [[November 5th]]
+> _Formal-ish Report 2: project updates: key problems_
 
-_Formal-ish Report 2: project updates: key problems_
+#### 9. [[November 11th]]
 
-9. [[November 11th]]
+> _studio time_  I might be away this week; conduct yourselves accordingly.
 
-_studio time_  I might be away this week; conduct yourselves accordingly.
+#### 10. [[November 19th]]
 
-10. [[November 19th]]
+> _Formal-ish Report 3: Work in progress- show us your paradata!_
 
-_Formal-ish Report 3: Work in progress- show us your paradata!_
+#### 11. [[November 26th]]
 
-11. [[November 26th]]
+> _studio time_
 
-_studio time_
+#### 12. [[December 3rd]]
 
-12. [[December 3rd]]
+> _Project Reveals_
 
-_Project Reveals_
-
-
+-> _reminder_ final devllog, anything else outstanding, due within the next ten days
 
