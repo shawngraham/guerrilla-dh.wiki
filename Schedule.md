@@ -37,7 +37,7 @@ _studio time_
 
 8. [[November 5th]]
 
-_Formal-ish Report 2: storyboards or paper prototypes of what you *think* you're going to build_
+_Formal-ish Report 2: project updates: key problems_
 
 9. [[November 11th]]
 
