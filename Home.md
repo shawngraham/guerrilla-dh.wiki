@@ -11,5 +11,6 @@ To get a sense of what you might end up doing in this course, see the prize winn
 + [Picturing LeBreton Flats](http://picturinglebretonflats.ca) ~ Wood
 + [Ottawa's First Chinatown](https://nathpicard.github.io/Old-Chinatown-Ottawa/) ~ Picard
 
-[![promo video](https://img.youtube.com/vi/xIZhyOtxvbQ/0.jpg)](https://www.youtube.com/watch?v=xIZhyOtxvbQ)
+[![promo video](https://img.youtube.com/vi/_eFrLjYhmwg/0.jpg)](https://www.youtube.com/watch?v=_eFrLjYhmwg)
 
+https://youtu.be/_eFrLjYhmwg
