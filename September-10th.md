@@ -2,7 +2,7 @@
 _What digital history is and could be; counternarratives and hidden stories; Ottawa as canvas; Your digital face is **you**. Which you do you want to be?_
 
 + digital history as a research method [eg Milner, Nanohistory](https://www.nanohistory.org//)
-+ digital history as a public engagement method [eg Omeka](https://omeka.org/]
++ digital history as a public engagement method [eg Omeka](https://omeka.org/)
 + digital history as the history of the last thirty years [eg Milligan, Web Archives](http://webarchives.ca/)
 + digital history and documenting the shittiness of the present [eg Documenting the Now](https://www.docnow.io/); [Torn Apart / Separandos](http://xpmethod.plaintext.in/torn-apart/volume/2/index)
 
