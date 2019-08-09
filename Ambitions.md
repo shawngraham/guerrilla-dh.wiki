@@ -30,6 +30,6 @@ This will be uncomfortable at times. It will be frustrating. When you hit the wa
 
 Your MA years will be tough, sometimes. Know that openly discussing failure is a normal part of digital history.
 
-It may happen that **nothing** you try to build works quite the way you want it to. So what? Digital history is a team sport.
+It may happen that **nothing** you try to build works quite the way you want it to. So what? Digital history is a team sport. Writing about failure is a bit like icing the puck - it gives you breathing room, it lets you set up a new play, it gets some fresh skaters out there.
 
 Congratulations - you're on the team!
