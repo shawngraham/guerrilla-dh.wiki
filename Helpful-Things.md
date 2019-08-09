@@ -1,4 +1,4 @@
-nb this page will be updated and added to as necessity or the spirit moves me throughout the term
+nb this page will be updated and added to as necessity or the spirit moves me throughout the term. Let me know when you encounter dead links.
 
 also nb that I'm following no particular kind of citation style or order denoting importance. If it's on here, it's on here for a reason.
 
@@ -27,6 +27,8 @@ also nb that I'm following no particular kind of citation style or order denotin
 [Conversations with Spaces](https://hcgilje.wordpress.com/about/)
 
 [Built on Bones](http://www.heritagejam.org/new-blog/2017/10/27/built-on-bones-katherine-cook)
+
+[Virtual and Augmented Reality in Public Archaeology Teaching](https://www.cambridge.org/core/journals/advances-in-archaeological-practice/article/virtual-and-augmented-reality-in-public-archaeology-teaching/47E67BAF60F453B55AACB854B84A2DE5/core-reader)
 
 ## Inspirations
 
