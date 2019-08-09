@@ -25,7 +25,7 @@ It's not that I'm paranoid, but we all should be. Have [DIY Feminist Cybersecuri
 
 + Have the linked texts referenced in [[Core Concepts]] read and annotated. They are mostly quite short. Use a 3w's approach: what is **w**eird; what is **w**onderful; what is **w**orrying - and why? 
 + Respond to each other as well.
-+ Remember that Hypothesis can annotated pdfs when opened in the browser.
++ Remember that Hypothesis can annotated pdf when opened in the browser.
 
 
 ### Help Re Hypothesis
