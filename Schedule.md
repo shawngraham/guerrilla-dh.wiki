@@ -18,13 +18,10 @@ _What do you want Digital History to be?_
 
 _Design thinking; affordances; Some guerilla technologies: projection mapping, augmented reality, location based digital games_ 
 
-4. October 1
+4. [[October 1st]]
 
 _poetic terrorism and art as sabotage; case studies; brainstorming_
 
-**Things to Read for Today** [chapters 2 & 6 (short) on Poetic Terrorism, Art sabotage](https://ia800208.us.archive.org/14/items/al_Hakim_Bey_T.A.Z._The_Temporary_Autonomous_Zone_Ontological_Anarchy_Poetic_Terror/Hakim_Bey__T.A.Z.__The_Temporary_Autonomous_Zone__Ontological_Anarchy__Poetic_Terrorism_a4.pdf), [Photovoice](http://womenofneokcphotovoice.oucreate.com/)
-
-**your online presence built; it should have one entry in it already reacting to what you have already done/learned. One devlog per week is now required for a total of 10 entries. See [[Assessment]]
 
 5. Oct 8
 
