@@ -27,31 +27,31 @@ _poetic terrorism and art as sabotage; case studies; brainstorming_
 
 _Formal-ish Presentation 1: Cracks in the System_
 
-6. October 15
-
-_making and the digital humanities; generonimos; [dhunplugged](https://playdhcu5000.github.io/dh-unplugged/)_
-
-7. October 29
+6. [[October 15th]]
 
 _studio time_
 
-8. November 5th
+7. [[October 29th]]
+
+_studio time_
+
+8. [[November 5th]]
 
 _Formal-ish Report 2: storyboards or paper prototypes of what you *think* you're going to build_
 
-9. November 11th
+9. [[November 11th]]
 
 _studio time_  I might be away this week; conduct yourselves accordingly.
 
-10. November 19th
+10. [[November 19th]]
 
 _Formal-ish Report 3: Work in progress- show us your paradata!_
 
-11. November 26th
+11. [[November 26th]]
 
 _studio time_
 
-12. December 3rd
+12. [[December 3rd]]
 
 _Project Reveals_
 
