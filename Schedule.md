@@ -6,12 +6,14 @@ Also here is some [[Neat stuff as I find it]].
 
 Click each date to see the associate plan-for-the-day, with readings, things to get done, and so on.
 
-1. [[September 10th]] [supporting slides](#)
+1. [[September 10th]] 
 
-_What digital history is and could be; counternarratives and hidden stories; Ottawa as canvas; the Library's [emerging technology collection](https://library.carleton.ca/research/collection/emerging-technology-collection)_
+_What digital history is and could be; counternarratives and hidden stories; Ottawa as canvas; Your digital face is **you**. Which you do you want to be?_
 
+2. [[September 17th]]
+_What do you want Digital History to be?_
 
-2. September 17th 
+3. September 24th 
 
 _Design thinking; affordances; Some guerilla technologies: projection mapping, augmented reality, location based digital games_ 
 
@@ -19,7 +21,7 @@ In particular, we are going to think of using these things in the first case aro
 
 **Things to Read for Today** Do check through the materials on the [[Helpful Things]] page; in particular, see Nowviskie's [Resistance in the Materials](http://nowviskie.org/2013/resistance-in-the-materials/) and [5 Spectra](http://nowviskie.org/2017/5-spectra/#more-3024). Also: [Zarzycki, Augmented Cities, Revealed Narratives](https://dl.acm.org/citation.cfm?doid=2992135.2992137)
 
-3. September 24th
+4. October 1
 
 _poetic terrorism and art as sabotage; case studies; brainstorming_
 
@@ -27,39 +29,37 @@ _poetic terrorism and art as sabotage; case studies; brainstorming_
 
 **your online presence built; it should have one entry in it already reacting to what you have already done/learned. One devlog per week is now required for a total of 10 entries. See [[Assessment]]
 
-4. Oct 1
+5. Oct 8
 
 _Formal-ish Presentation 1: cracks in the system. How has your chosen tech been used in Ottawa? How could it be used? What are its affordances and edges? Where and why do these resonate with the history you wish to tell/explore? What is it that you don't know but need to find out?_
 
-5. October 8
+6. October 15
 
 _making and the digital humanities; generonimos; [dhunplugged](https://playdhcu5000.github.io/dh-unplugged/)_
 
-6. October 15
-
-_studio time_
-
 7. October 29
 
-_Formal-ish Report 2: storyboards or paper prototypes of what you *think* you're going to build_
+_studio time_
 
 8. November 5th
 
+_Formal-ish Report 2: storyboards or paper prototypes of what you *think* you're going to build_
+
+9. November 11th
+
 _studio time_  I might be away this week; conduct yourselves accordingly.
-
-9. November 12th
-
-_Formal-ish Report 3: Work in progress- show us your paradata!_
 
 10. November 19th
 
-_studio time_
+_Formal-ish Report 3: Work in progress- show us your paradata!_
 
 11. November 26th
 
-_Project Reveals_
+_studio time_
 
 12. December 3rd
 
-_Formal-ish report 4: The Aftermath_
+_Project Reveals_
+
+
 
