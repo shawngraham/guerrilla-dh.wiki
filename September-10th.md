@@ -1,0 +1,37 @@
+# Topics
+_What digital history is and could be; counternarratives and hidden stories; Ottawa as canvas; Your digital face is **you**. Which you do you want to be?_
+
++ digital history as a research method [eg Milner, Nanohistory](https://www.nanohistory.org//)
++ digital history as a public engagement method [eg Omeka](https://omeka.org/]
++ digital history as the history of the last thirty years [eg Milligan, Web Archives](http://webarchives.ca/)
++ digital history and documenting the shittiness of the present [eg Documenting the Now](https://www.docnow.io/); [Torn Apart / Separandos](http://xpmethod.plaintext.in/torn-apart/volume/2/index)
+
+and maybe digital history is also .... playful? [Historical Friction](http://shawngraham.github.io/historicalfriction); [Voices Recognition](https://www.youtube.com/watch?v=wAdbynt4gyw)
+
+## Practical
+
++ Building your online face with [Hugo & Netlify](https://app.netlify.com/sites/upbeat-nobel-727f34/overview)
+   + Customize the front page so that it displays 
+     + a quick bio
+     + a statement about your proposed/actual research
+     + your [ORCID](https://orcid.org/)
+     + an initial post that doesn't really have to say much more than 'hello world!' <- I just want you to see how to do this, because this is where your development logs will eventually be found.
+
+***
+
+## To read before next week
+
+It's not that I'm paranoid, but we all should be. Have [DIY Feminist Cybersecurity](https://hackblossom.org/cybersecurity/) read for next week. It's ok if you don't understand or are not familiar with everything that is going on there. Browse and annotate what you have questions about.
+
++ Have the linked texts referenced in [[Core Concepts]] read and annotated. They are mostly quite short. Use a 3w's approach: what is **w**eird; what is **w**onderful; what is **w**orrying - and why? 
++ Respond to each other as well.
++ Remember that Hypothesis can annotated pdfs when opened in the browser.
+
+
+### Help Re Hypothesis
+
+Here's [a quick start for getting hypothesis installed and running on your machine](https://web.hypothes.is/quick-start-guide-for-students/)
+
+Here's [some guidance on what constitutes a good annotation](https://web.hypothes.is/annotation-tips-for-students/)
+
+Remember, you should join our class hypothesis group so that you don't litter people's webpages with public annotations. Your annotations will only be visible to members of our group when you're _in_ the group. You can also make _private_ annotations, which is **extremely** handy when you're reading a lot of online materials for your research. [Here is guidance on how to download your annotations - so you can use them in eg a paper](https://web.hypothes.is/help/how-do-i-export-my-annotations/).
