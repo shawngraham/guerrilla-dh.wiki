@@ -23,9 +23,9 @@ _Design thinking; affordances; Some guerilla technologies: projection mapping, a
 _poetic terrorism and art as sabotage; case studies; brainstorming_
 
 
-5. Oct 8
+5. [[October 8th]]
 
-_Formal-ish Presentation 1: cracks in the system. How has your chosen tech been used in Ottawa? How could it be used? What are its affordances and edges? Where and why do these resonate with the history you wish to tell/explore? What is it that you don't know but need to find out?_
+_Formal-ish Presentation 1: Cracks in the System_
 
 6. October 15
 
