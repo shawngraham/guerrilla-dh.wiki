@@ -1,3 +1,16 @@
+**this page needs a serious overhaul**
+
+http://www.klikaklu.com/index.html
+
+https://www.cluekeeper.com/
+
+http://taleblazer.org/about#play
+
+https://izi.travel/en/
+
+https://voicemap.me/tutorial
+
+
 Part of the guerilla ethos is to take existing tools and repurpose them in ways that might subvert their original point, in service of a larger goal. Yes, you can learn to do all of this from scratch, but we only have 12 weeks and let's face it, you are far more likely to have to use someone else's platform in the future than have the opportunity to build your own. So let's screw with expectations, shall we?
 
 ## projection mapping: 
