@@ -1,5 +1,7 @@
 **this page needs to be trashed** and replaced with a clearer version, more obviously tied to the schedule
 
+Joanne Hammond, 2017 Decolonizing BC’s Roadside History https://culturallymodified.org/decolonizing-bcs-roadside-history/
+
 Jennifer Guiliano and Carolyn Heitman, "Difficult Heritage and the Complexities of Indigenous Data," Journal of Cultural Analytics. August 13, 2019. doi: 10.22148/16.044 [link](https://culturalanalytics.org/2019/08/difficult-heritage-and-the-complexities-of-indigenous-data/)
 
 nb this page will be updated and added to as necessity or the spirit moves me throughout the term. Let me know when you encounter dead links.
