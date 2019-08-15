@@ -1,5 +1,7 @@
 **this page needs a serious overhaul**
 
+https://journal.code4lib.org/articles/14632 <- AR w/ A-Frame, browser based. Promising.
+
 http://www.klikaklu.com/index.html
 
 https://www.cluekeeper.com/
