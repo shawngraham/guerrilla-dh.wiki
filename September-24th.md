@@ -23,4 +23,7 @@ Other times, you have to scrape. Here's [a Programming Historian tutorial on bas
 Nowviskie's [Resistance in the Materials](http://nowviskie.org/2013/resistance-in-the-materials/) and [5 Spectra](http://nowviskie.org/2017/5-spectra/#more-3024). Also: [Zarzycki, Augmented Cities, Revealed Narratives](https://dl.acm.org/citation.cfm?doid=2992135.2992137)
 
 [Ghosts in the Garden Video](https://vimeo.com/69167075)
- Steve Poole (2018) Ghosts in the Garden: locative gameplay and historical interpretation from below, International Journal of Heritage Studies, 24:3, 300-314, [DOI: 10.1080/13527258.2017.1347887](https://www.tandfonline.com/doi/full/10.1080/13527258.2017.1347887) 
+
+Steve Poole (2018) Ghosts in the Garden: locative gameplay and historical interpretation from below, International Journal of Heritage Studies, 24:3, 300-314, [DOI: 10.1080/13527258.2017.1347887](https://www.tandfonline.com/doi/full/10.1080/13527258.2017.1347887) 
+
+Butler, Toby 2007. Memoryscape: how audio walks can deepen our sense of place by integrating art, oral history and cultural geography. Geography Compass. 1 (3). [full text](https://repository.uel.ac.uk/download/f5f13336100a471a7f77fefa0fc5a6bd6cf7ba5b8215a66b2abd3b92debe4e74/188878/Butler%2CT%20%282007%29%20GC%201%283%29%20360-72.pdf)
