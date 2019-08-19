@@ -22,5 +22,5 @@ Other times, you have to scrape. Here's [a Programming Historian tutorial on bas
 
 Nowviskie's [Resistance in the Materials](http://nowviskie.org/2013/resistance-in-the-materials/) and [5 Spectra](http://nowviskie.org/2017/5-spectra/#more-3024). Also: [Zarzycki, Augmented Cities, Revealed Narratives](https://dl.acm.org/citation.cfm?doid=2992135.2992137)
 
-[Ghosts in the Garden] <iframe src="https://player.vimeo.com/video/69167075" width="640" height="360" frameborder="0" allow="autoplay; fullscreen" allowfullscreen></iframe>
-<p><a href="https://vimeo.com/69167075">Ghosts in the Garden - REACT 2012</a> from <a href="https://vimeo.com/silicon19">Silicon19</a> on <a href="https://vimeo.com">Vimeo</a>.</p>
+[Ghosts in the Garden Video](https://vimeo.com/69167075)
+ Steve Poole (2018) Ghosts in the Garden: locative gameplay and historical interpretation from below, International Journal of Heritage Studies, 24:3, 300-314, [DOI: 10.1080/13527258.2017.1347887](https://www.tandfonline.com/doi/full/10.1080/13527258.2017.1347887) 
