@@ -21,3 +21,6 @@ Other times, you have to scrape. Here's [a Programming Historian tutorial on bas
 **Things to Read for Today**   
 
 Nowviskie's [Resistance in the Materials](http://nowviskie.org/2013/resistance-in-the-materials/) and [5 Spectra](http://nowviskie.org/2017/5-spectra/#more-3024). Also: [Zarzycki, Augmented Cities, Revealed Narratives](https://dl.acm.org/citation.cfm?doid=2992135.2992137)
+
+[Ghosts in the Garden] <iframe src="https://player.vimeo.com/video/69167075" width="640" height="360" frameborder="0" allow="autoplay; fullscreen" allowfullscreen></iframe>
+<p><a href="https://vimeo.com/69167075">Ghosts in the Garden - REACT 2012</a> from <a href="https://vimeo.com/silicon19">Silicon19</a> on <a href="https://vimeo.com">Vimeo</a>.</p>
