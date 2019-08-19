@@ -3,7 +3,7 @@ _What digital history is and could be; counternarratives and hidden stories; Ott
 
 + digital history as a research method [eg Milner, Nanohistory](https://www.nanohistory.org//)
 + digital history as a public engagement method [eg Omeka](https://omeka.org/)
-+ digital history as the history of the last thirty years [eg Milligan, Web Archives](http://webarchives.ca/)
++ digital history as the history of the last thirty years [eg Milligan, Web Archives](http://webarchives.ca/) and [here](https://theconversation.com/historians-archival-research-looks-quite-different-in-the-digital-age-121096)
 + digital history and documenting the shittiness of the present [eg Documenting the Now](https://www.docnow.io/); [Torn Apart / Separandos](http://xpmethod.plaintext.in/torn-apart/volume/2/index)
 
 and maybe digital history is also .... playful? [Historical Friction](http://shawngraham.github.io/historicalfriction); [Voices Recognition](https://www.youtube.com/watch?v=wAdbynt4gyw)
