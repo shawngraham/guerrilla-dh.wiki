@@ -1,6 +1,18 @@
 **this page needs a serious overhaul**
 
+
+## Simple AR 
 https://journal.code4lib.org/articles/14632 <- AR w/ A-Frame, browser based. Promising.
+
+https://aframe.io/blog/arjs/
+
+https://medium.com/@akashkuttappa/using-3d-models-with-ar-js-and-a-frame-84d462efe498
+
+## More complex (but more powerful) AR
+
+https://programminghistorian.org/en/lessons/creating-mobile-augmented-reality-experiences-in-unity
+
+## Sound & Location based experiences
 
 http://www.klikaklu.com/index.html
 
@@ -50,4 +62,4 @@ requires gstreamer; grab the packages here: [https://gstreamer.freedesktop.org/d
 
 [SCANN3D, Android App](http://scann3d.smartmobilevision.com/)
 
-[VSFM](https://github.com/shawngraham/ar-archaeology/blob/master/workshop%20materials/3d%20model%20building%20with%20VSFM%20on%20the%20command%20line.md)
+Command line photogrammetry with [meshroom](https://github.com/o-date/photogrammetry)
