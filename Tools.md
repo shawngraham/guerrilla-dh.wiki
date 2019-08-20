@@ -8,6 +8,8 @@ https://aframe.io/blog/arjs/
 
 https://medium.com/@akashkuttappa/using-3d-models-with-ar-js-and-a-frame-84d462efe498
 
+The critical part here is the 'marker' (which you can make with [this](https://jeromeetienne.github.io/AR.js/three.js/examples/marker-training/examples/generator.html)). However, the black border seems to be a necessary part - the system won't recognize without it. For more elegant markers (like eg the interior of a picture frame) use the workflow below:
+
 ## More complex (but more powerful) AR
 
 https://programminghistorian.org/en/lessons/creating-mobile-augmented-reality-experiences-in-unity
