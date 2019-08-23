@@ -8,6 +8,9 @@ _What digital history is and could be; counternarratives and hidden stories; Ott
 
 and maybe digital history is also .... playful? [Historical Friction](http://shawngraham.github.io/historicalfriction); [Voices Recognition](https://www.youtube.com/watch?v=wAdbynt4gyw)
 
+[Some supporting slides I may or may not use](https://hackmd.io/@drgraham/gdph-9-10#) | 
+[Source for the slides](https://hackmd.io/HO7RNCp5TwiQ3CqC1p0Epw?view)
+
 ## Practical
 
 + Building your online face with [Hugo & Netlify](https://app.netlify.com/sites/upbeat-nobel-727f34/overview)
