@@ -8,7 +8,7 @@ In particular, we are going to think of using these things in the first case aro
 
 For those of you interested in projection mapping, I will bring in my short-throw projector and you can give [mapmap](https://mapmapteam.github.io/) a try. See [[Tools]] for some hints.
 
-Alternatively, some of you might want to play with [echoes.xyz] for some aural augmented reality.
+Alternatively, some of you might want to play with [echoes.xyz](https://echoes.xyz) for some aural augmented reality. If you install it on your phone, you might be in for a surprise in the Quad...
 
 Guerilla DH also involves gathering data. There are different ways to achieve this. Here are two more-or-less 'official' ways to do this:
 
