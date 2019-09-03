@@ -8,6 +8,8 @@ _What digital history is and could be; counternarratives and hidden stories; Ott
 
 and maybe digital history is also .... playful? [Historical Friction](http://shawngraham.github.io/historicalfriction); [Voices Recognition](https://www.youtube.com/watch?v=wAdbynt4gyw)
 
+**Sept 3 update** - this just came out [The History of Science and the Science of History: Computational Methods, Algorithms, and the Future of the Field](https://www.journals.uchicago.edu/doi/full/10.1086/705543). If you have time, give it a quick once-over. 
+
 [Some supporting slides I may or may not use](https://hackmd.io/@drgraham/gdph-9-10#) | 
 [Source for the slides](https://hackmd.io/HO7RNCp5TwiQ3CqC1p0Epw?view)
 
