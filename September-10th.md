@@ -10,6 +10,8 @@ and maybe digital history is also .... playful? [Historical Friction](http://sha
 
 **Sept 3 update** - this just came out [The History of Science and the Science of History: Computational Methods, Algorithms, and the Future of the Field](https://www.journals.uchicago.edu/doi/full/10.1086/705543). If you have time, give it a quick once-over. 
 
+oh, and [Led By Donkeys](https://twitter.com/ByDonkeys/status/1169213374896496640) is doing superb guerrilla work. Check 'em out.
+
 [Some supporting slides I may or may not use](https://hackmd.io/@drgraham/gdph-9-10#) | 
 [Source for the slides](https://hackmd.io/HO7RNCp5TwiQ3CqC1p0Epw?view)
 
