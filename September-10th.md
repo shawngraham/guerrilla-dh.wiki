@@ -17,7 +17,7 @@ oh, and [Led By Donkeys](https://twitter.com/ByDonkeys/status/116921337489649664
 
 ## Practical
 
-+ Building your online face with [Hugo & Netlify](https://app.netlify.com/sites/upbeat-nobel-727f34/overview)
++ Building your online face with [Hugo & Netlify](https://upbeat-nobel-727f34.netlify.com/)
    + Customize the front page so that it displays 
      + a quick bio
      + a statement about your proposed/actual research
