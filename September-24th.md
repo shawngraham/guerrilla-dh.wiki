@@ -27,3 +27,7 @@ Nowviskie's [Resistance in the Materials](http://nowviskie.org/2013/resistance-i
 Steve Poole (2018) Ghosts in the Garden: locative gameplay and historical interpretation from below, International Journal of Heritage Studies, 24:3, 300-314, [DOI: 10.1080/13527258.2017.1347887](https://www.tandfonline.com/doi/full/10.1080/13527258.2017.1347887) 
 
 Butler, Toby 2007. Memoryscape: how audio walks can deepen our sense of place by integrating art, oral history and cultural geography. Geography Compass. 1 (3). [full text](https://repository.uel.ac.uk/download/f5f13336100a471a7f77fefa0fc5a6bd6cf7ba5b8215a66b2abd3b92debe4e74/188878/Butler%2CT%20%282007%29%20GC%201%283%29%20360-72.pdf)
+
+** Just spotted **
+
+Talk about a guerrilla action - an employee of a company that makes software used by ICE had written an open-source module used by the company. But, as the owner and maintainer of that piece of code, he decided he didn't want it being used to help ICE. _So he deleted it_. [Here's what happened next](https://www.vice.com/en_us/article/qvg3q5/chef-not-renewing-ice-immigration-customs-enforcement-contract-after-code-deleting-protest). On a similar note, see ['First, do no harm'](https://firstdonoharm.dev/).
