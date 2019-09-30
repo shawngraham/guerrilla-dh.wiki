@@ -1,7 +1,7 @@
 Your devlog links go here:
 
 - [Marissa](https://marissafoley.netlify.com/)
--
+- [Ayda](https://aydaloewenclarke.netlify.com/)
 -
 -
 
