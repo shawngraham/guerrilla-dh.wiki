@@ -2,8 +2,9 @@ Your devlog links go here:
 
 - [Marissa](https://marissafoley.netlify.com/)
 - [Ayda](https://aydaloewenclarke.netlify.com/)
--
--
+- [Madeleine](https://madeleine-mcdougall.netlify.com/)
+- [Nick](https://nickmc.netlify.com/)
+- [Sabrina](https://sabrina-schoch.netlify.com/)
 
 Shawn's in-class notes on your discussions:
 
