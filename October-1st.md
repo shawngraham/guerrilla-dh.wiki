@@ -1,6 +1,10 @@
 ## Topics
 There are stories and dangerous histories all around us. Today is about brainstorming what some of these topics might be in Ottawa and effective ways to address them - projection mapping, location based AR, image swapping AR, sounds, games. How might we reprogram a physical space with digital data?
 
+### by the way
+
+- anybody have any experience with videotaping? Or want to gain the same? We need some help with the Shannon Lectures
+
 ## Practical
 
 - using Github to collaborate; forking & updating; project pages & kanban boards
