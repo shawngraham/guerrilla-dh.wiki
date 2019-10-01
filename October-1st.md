@@ -17,7 +17,9 @@ There are stories and dangerous histories all around us. Today is about brainsto
 
 ---
 
-**Things to Read for Today** [chapters 2 & 6 (short) on Poetic Terrorism, Art sabotage](https://ia800208.us.archive.org/14/items/al_Hakim_Bey_T.A.Z._The_Temporary_Autonomous_Zone_Ontological_Anarchy_Poetic_Terror/Hakim_Bey__T.A.Z.__The_Temporary_Autonomous_Zone__Ontological_Anarchy__Poetic_Terrorism_a4.pdf), [Photovoice](http://womenofneokcphotovoice.oucreate.com/)
+**Things to Read for Today** future iterations of this course will find better pieces to discuss here on the intersection of anarchy with guerrilla dh.
+
+ [Photovoice](http://womenofneokcphotovoice.oucreate.com/)
 
 ## Things that are due
 
