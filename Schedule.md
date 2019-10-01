@@ -20,7 +20,7 @@ Click each date to see the associate plan-for-the-day, with readings, things to 
 
 #### 4. [[October 1st]]
 
-> _poetic terrorism and art as sabotage; case studies; brainstorming_
+> _anarchism & guerrilla dh case studies; brainstorming_
 
 #### 5. [[October 8th]]
 
