@@ -56,5 +56,7 @@ I might be away this week; if so, the report will happen next week and this week
 
 > _Project Reveals_
 
+I *forgot* that I'm giving a talk at the CSTM on Dec 3. Theme is museums & dh. If you want to come, you're most welcome, I'll sneak you in the door. Let me know. Your 'project reveal' can be a virtual thing, a recorded talk, a softlaunch website, lots of options.
+
 -> _reminder_ final devllog, anything else outstanding, due within the next ten days
 
