@@ -6,5 +6,6 @@ What are the environmental impacts of your approach?(See for instance Crawford a
 
 What are the human and social impacts?  Who is excluded from your work by your choices? (You might wish to consider your work in the light of the phenomenon of [digital redlining](https://www.commonsense.org/education/articles/digital-redlining-access-and-privacy)).
 
-
+---
+maybe something we might do today, if time/interest allows: scraping websites with R. See [this version of ch 4 of the Historian's macroscope](https://docs.google.com/document/d/1AnKiI1l_qeNHGkPXp3DWtiIRK0cEJXRhLHP-lqt27L0/edit) which we'll try with [this cloud version of R Studio, courtesy ODATE](https://github.com/o-date/generic-R-space)
 
